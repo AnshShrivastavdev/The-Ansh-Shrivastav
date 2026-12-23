@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" fill="none">
+  <rect width="720" height="480" fill="#111319"/>
+  <rect x="24" y="24" width="672" height="432" stroke="#f7f3ee" stroke-opacity="0.18"/>
+  <rect x="24" y="24" width="8" height="432" fill="#f2140c"/>
+  <g stroke="#f7f3ee" stroke-opacity="0.18" stroke-width="1.5">
+    <rect x="466" y="132" width="176" height="176"/>
+    <rect x="506" y="172" width="96" height="96" stroke="#f2140c" stroke-opacity="0.7"/>
+    <path d="M466 184H506M466 220H506M466 256H506M602 184H642M602 220H642M602 256H642"/>
+    <path d="M518 132V172M554 132V172M590 132V172M518 268V308M554 268V308M590 268V308"/>
+  </g>
+  <text x="58" y="68" fill="#f2140c" font-family="ui-monospace, Consolas, monospace" font-size="14" letter-spacing="2">BACKGROUND 11 · ENGINEERING</text>
+  <text x="58" y="210" fill="#f7f3ee" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="64" letter-spacing="2">VLSI &amp;</text>
+  <text x="58" y="272" fill="#f7f3ee" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="56" letter-spacing="1.5">SEMICONDUCTORS</text>
+  <line x1="58" y1="396" x2="668" y2="396" stroke="#f7f3ee" stroke-opacity="0.16"/>
+  <text x="58" y="426" fill="#f7f3ee" fill-opacity="0.5" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="1.5">RIBBON PLACEHOLDER · 11 / 12</text>
+</svg>
+

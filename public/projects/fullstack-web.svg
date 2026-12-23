@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" fill="none">
+  <rect width="720" height="480" fill="#101218"/>
+  <rect x="24" y="24" width="672" height="432" stroke="#f7f3ee" stroke-opacity="0.18"/>
+  <rect x="24" y="24" width="8" height="432" fill="#f2140c"/>
+  <g stroke="#f7f3ee" stroke-opacity="0.2" stroke-width="1.5">
+    <rect x="458" y="132" width="194" height="162"/>
+    <line x1="458" y1="162" x2="652" y2="162"/>
+    <circle cx="478" cy="147" r="4" fill="#f2140c" stroke="none"/>
+    <circle cx="494" cy="147" r="4" fill="#f7f3ee" fill-opacity="0.4" stroke="none"/>
+    <path d="M484 202H588M484 228H624M484 254H556"/>
+  </g>
+  <text x="58" y="68" fill="#f2140c" font-family="ui-monospace, Consolas, monospace" font-size="14" letter-spacing="2">CORE FOCUS 07 · PRIMARY</text>
+  <text x="58" y="210" fill="#f7f3ee" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="60" letter-spacing="1.5">FULL-STACK</text>
+  <text x="58" y="272" fill="#f7f3ee" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="60" letter-spacing="1.5">WEB DEV</text>
+  <line x1="58" y1="396" x2="668" y2="396" stroke="#f7f3ee" stroke-opacity="0.16"/>
+  <text x="58" y="426" fill="#f7f3ee" fill-opacity="0.5" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="1.5">REACT · TYPESCRIPT · TAILWIND · 07 / 12</text>
+</svg>
+

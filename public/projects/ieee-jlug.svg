@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" fill="none">
+  <rect width="720" height="480" fill="#101116"/>
+  <rect x="24" y="24" width="672" height="432" stroke="#f7f3ee" stroke-opacity="0.2"/>
+  <rect x="24" y="24" width="672" height="8" fill="#f2140c"/>
+  <g stroke="#f7f3ee" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+    <circle cx="524" cy="214" r="44"/>
+    <circle cx="584" cy="214" r="44" stroke="#f2140c" stroke-opacity="0.7"/>
+    <circle cx="554" cy="176" r="44"/>
+  </g>
+  <text x="58" y="68" fill="#f2140c" font-family="ui-monospace, Consolas, monospace" font-size="14" letter-spacing="2">COMMUNITY 12 · LEADERSHIP</text>
+  <text x="58" y="206" fill="#f7f3ee" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="60" letter-spacing="1.5">IEEE JEC &amp;</text>
+  <text x="58" y="268" fill="#f7f3ee" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="60" letter-spacing="1.5">JLUG TEAM</text>
+  <line x1="58" y1="396" x2="668" y2="396" stroke="#f7f3ee" stroke-opacity="0.16"/>
+  <text x="58" y="426" fill="#f7f3ee" fill-opacity="0.5" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="1.5">RIBBON PLACEHOLDER · 12 / 12</text>
+</svg>
+

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" fill="none">
+  <rect width="720" height="480" fill="#16171d"/>
+  <rect x="24" y="24" width="672" height="432" stroke="#f7f3ee" stroke-opacity="0.2"/>
+  <g stroke="#f7f3ee" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+    <circle cx="496" cy="176" r="14"/>
+    <circle cx="496" cy="256" r="14"/>
+    <circle cx="566" cy="216" r="16" stroke="#f2140c" stroke-opacity="0.85"/>
+    <circle cx="628" cy="216" r="14"/>
+    <line x1="510" y1="183" x2="552" y2="208"/>
+    <line x1="510" y1="249" x2="552" y2="224"/>
+    <line x1="582" y1="216" x2="614" y2="216"/>
+  </g>
+  <text x="58" y="68" fill="#f2140c" font-family="ui-monospace, Consolas, monospace" font-size="14" letter-spacing="2">STRENGTH 09 · INTELLIGENCE</text>
+  <text x="58" y="210" fill="#f7f3ee" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="60" letter-spacing="1.5">AI / ML</text>
+  <text x="58" y="272" fill="#f7f3ee" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="56" letter-spacing="1.5">INTEGRATION</text>
+  <line x1="58" y1="396" x2="668" y2="396" stroke="#f7f3ee" stroke-opacity="0.16"/>
+  <text x="58" y="426" fill="#f7f3ee" fill-opacity="0.5" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="1.5">GEMINI API · PYTHON ML · 09 / 12</text>
+</svg>
+

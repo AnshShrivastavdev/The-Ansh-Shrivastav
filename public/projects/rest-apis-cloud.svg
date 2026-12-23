@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" fill="none">
+  <rect width="720" height="480" fill="#f2ede4"/>
+  <rect x="24" y="24" width="672" height="432" stroke="#111216" stroke-opacity="0.22"/>
+  <g stroke="#111216" stroke-opacity="0.26" stroke-width="1.8" fill="none">
+    <rect x="466" y="138" width="176" height="44"/>
+    <rect x="466" y="198" width="176" height="44" stroke="#f2140c" stroke-opacity="0.75"/>
+    <rect x="466" y="258" width="176" height="44"/>
+    <line x1="554" y1="182" x2="554" y2="198"/>
+    <line x1="554" y1="242" x2="554" y2="258"/>
+  </g>
+  <text x="58" y="68" fill="#f2140c" font-family="ui-monospace, Consolas, monospace" font-size="14" letter-spacing="2">CORE FOCUS 08 · BACKEND</text>
+  <text x="58" y="210" fill="#111216" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="60" letter-spacing="1.5">REST APIS &amp;</text>
+  <text x="58" y="272" fill="#111216" font-family="Impact, 'Arial Narrow', Arial, sans-serif" font-size="60" letter-spacing="1.5">DATABASES</text>
+  <line x1="58" y1="396" x2="668" y2="396" stroke="#111216" stroke-opacity="0.2"/>
+  <text x="58" y="426" fill="#111216" fill-opacity="0.52" font-family="ui-monospace, Consolas, monospace" font-size="12" letter-spacing="1.5">FLASK · FASTAPI · MONGODB · 08 / 12</text>
+</svg>
+
