@@ -6,13 +6,15 @@ const FONT_STYLESHEET =
 
 export const metadata: Metadata = {
   title:
-    "Ansh Shrivastav — Web Developer | AI/ML Integration | VLSI & Semiconductor Electronics",
+    "Ansh Shrivastav — Software Developer | ML Integration | VLSI Enthusiast",
   description:
-    "Portfolio of Ansh Shrivastav — Web Developer building modern full-stack web applications with AI/ML integration, supported by an Electrical Engineering background in VLSI and semiconductor electronics at Jabalpur Engineering College (JEC), Jabalpur.",
+    "Portfolio of Ansh Shrivastav — an Electrical Engineering student at JEC Jabalpur passionate about hardware systems, modern software applications, ML integration, and VLSI / RTL design (Verilog HDL).",
   keywords: [
     "Ansh Shrivastav",
+    "Software Developer",
     "Web Developer",
     "Full-Stack Developer",
+    "ML Integration",
     "AI/ML Integration",
     "React",
     "TypeScript",
@@ -21,13 +23,14 @@ export const metadata: Metadata = {
     "FastAPI",
     "VLSI",
     "RTL Design",
+    "Verilog HDL",
     "NIELIT",
     "Jabalpur Engineering College",
   ],
   openGraph: {
-    title: "Ansh Shrivastav — Web Developer & AI/ML Integration",
+    title: "Ansh Shrivastav — Software Developer | ML Integration | VLSI Enthusiast",
     description:
-      "Building Digital Experiences with Code & Intelligence. Web development, full-stack systems, AI/ML integration, and VLSI fundamentals.",
+      "An Electrical Engineering student working across hardware systems, modern software applications, ML integration, and RTL design using Verilog HDL.",
     type: "website",
   },
 }

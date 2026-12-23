@@ -25,7 +25,7 @@ export function SkillsSection({ theme = "dark" }: SkillsSectionProps) {
         <SectionHeader
           eyebrow="02 / Technical skills"
           title={"Full-Stack Toolkit\n& Engineering Depth"}
-          description="Frontend, backend, and software development lead the stack — complemented by AI/ML integration and an Electrical & VLSI engineering background."
+          description="Software engineering and modern web technologies paired with ML integration and an Electrical Engineering, digital systems, and VLSI foundation."
         />
 
         <div className="border-b border-[var(--border)] py-6 text-[var(--fg)] sm:py-8">

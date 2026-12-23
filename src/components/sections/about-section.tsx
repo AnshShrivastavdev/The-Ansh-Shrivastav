@@ -21,8 +21,8 @@ const FACT_ICONS = {
 } as const
 
 const HIGHLIGHT_TARGETS = [
-  { phrase: "web development", action: "underline" as const, delay: 0.35 },
-  { phrase: "AI/ML integration", action: "highlight" as const, delay: 0.6 },
+  { phrase: "hardware engineering", action: "underline" as const, delay: 0.35 },
+  { phrase: "VLSI", action: "highlight" as const, delay: 0.6 },
 ]
 
 function renderHighlightedLead(text: string): ReactNode[] {
@@ -71,7 +71,7 @@ export function AboutSection({ theme = "dark" }: { theme?: ThemeMode }) {
       <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <SectionHeader
           eyebrow="01 / About me"
-          title={"Web Development First,\nEngineered With Depth."}
+          title={"Hardware & Software,\nEngineered Together."}
           description={SITE_PROFILE.professionalHeadline}
           headingClassName="lg:text-7xl"
         />
@@ -84,7 +84,7 @@ export function AboutSection({ theme = "dark" }: { theme?: ThemeMode }) {
                 photoAlt={SITE_PROFILE.portraitAlt}
                 photoPosition={SITE_PROFILE.portraitObjectPosition}
                 name={SITE_PROFILE.name}
-                role="Web Developer · AI/ML Integration"
+                role="Software Developer · ML · VLSI"
                 badge="Verified"
                 status="JEC Jabalpur"
                 statusColor="#f2140c"

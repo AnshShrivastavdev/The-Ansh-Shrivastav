@@ -10,11 +10,11 @@ export const SITE_PROFILE = {
   duration: "2025–2029",
   currentYear: "Second Year",
   professionalHeadline:
-    "Web Developer | AI/ML Integration | VLSI & Semiconductor Electronics",
+    "Software Developer | ML Integration | VLSI Enthusiast",
   tagline: "Building Digital Experiences with Code & Intelligence.",
-  heroCountLabel: "( Web Dev · AI/ML · 2025–2029 )",
+  heroCountLabel: "( Software · ML · VLSI · 2025–2029 )",
   heroDescription:
-    "Web Developer focused on modern web applications, full-stack development, and AI/ML integration, with an additional background in VLSI and semiconductor electronics.",
+    "An Electrical Engineering student passionate about hardware systems, building modern software applications, and exploring the intersection of intelligent computing and technology.",
   portraitSrc: "/images/ansh-profile.jpg",
   portraitPlaceholderHint: "/images/ansh-profile.jpg",
   portraitIsPlaceholder: false,
@@ -23,27 +23,26 @@ export const SITE_PROFILE = {
   primaryCta: { label: "Explore My Work", href: "#projects" },
   secondaryCta: { label: "Let's Connect", href: "#contact" },
   aboutParagraphs: [
-    "I am an Electrical Engineering undergraduate at Jabalpur Engineering College with a strong interest in web development, full-stack applications, and AI/ML integration.",
-    "I work with modern frontend and backend technologies, databases, REST APIs, and cloud-based services to develop functional and user-focused digital solutions.",
-    "My experience includes developing web applications, integrating AI APIs, working with databases, and collaborating on technology-driven projects.",
-    "Alongside software development, my engineering background allows me to explore VLSI, semiconductor electronics, IoT, and hardware–software integration.",
-    "I believe in continuous learning, practical implementation, and building technology that solves meaningful problems.",
+    "I'm an Electrical Engineering student at JEC Jabalpur with a strong interest in hardware engineering, VLSI, and digital system design.",
+    "Alongside my core engineering interests, I actively develop software applications, work with modern web technologies, and explore Machine Learning integration to build practical, intelligent solutions.",
+    "My experience spans web development, software engineering projects, and RTL design using Verilog HDL through my ongoing NIELIT internship.",
+    "I enjoy working across the software and hardware domains, understanding how both layers come together to shape modern technology.",
   ],
   aboutFacts: [
     {
       key: "focus",
-      label: "Primary Focus",
-      value: "Web Development & Full-Stack Applications",
+      label: "Software & Web",
+      value: "Modern Web Applications & Full-Stack Systems",
     },
     {
       key: "ai",
-      label: "Complementary",
-      value: "AI/ML & API Integration",
+      label: "ML Integration",
+      value: "Machine Learning & AI APIs",
     },
     {
       key: "background",
-      label: "Engineering Background",
-      value: "VLSI, Semiconductors & RTL Design",
+      label: "Hardware & VLSI",
+      value: "Digital Systems & RTL Design (Verilog HDL)",
     },
     {
       key: "education",
