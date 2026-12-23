@@ -9,7 +9,9 @@ import { Reveal } from "@/components/shared/reveal"
 import ReflectiveCard from "@/components/ui/reflective-card"
 import { TextAnimate } from "@/components/ui/text-animate"
 import { Highlighter } from "@/components/ui/highlighter"
+import { PixelCard } from "@/components/ui/pixel-card"
 import { EASE_OUT } from "@/lib/constants"
+import type { ThemeMode } from "@/types"
 
 const FACT_ICONS = {
   focus: Code2,
@@ -58,7 +60,7 @@ function renderHighlightedLead(text: string): ReactNode[] {
   return parts
 }
 
-export function AboutSection() {
+export function AboutSection({ theme = "dark" }: { theme?: ThemeMode }) {
   const prefersReduced = useReducedMotion()
 
   return (
@@ -144,26 +146,50 @@ export function AboutSection() {
             </div>
 
             <div className="mt-12 grid gap-4 sm:grid-cols-2">
-              {SITE_PROFILE.aboutFacts.map((fact) => {
+              {SITE_PROFILE.aboutFacts.map((fact, idx) => {
                 const Icon = FACT_ICONS[fact.key]
                 return (
-                  <div
+                  <PixelCard
                     key={fact.key}
-                    className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-6 transition-colors duration-150 hover:border-[var(--border-strong)] hover:bg-[var(--surface-elevated)]"
+                    theme={theme}
+                    colors={
+                      theme === "dark"
+                        ? ["#f7f3ee", "#b3b0a9", "#737373"]
+                        : ["#14151a", "#525252", "#a3a3a3"]
+                    }
+                    glowColor={theme === "dark" ? "#a3a3a3" : "#525252"}
+                    shape="square"
+                    origin="center"
+                    gap={5}
+                    pixelSize={2}
+                    speed={35}
+                    revealDuration={600}
+                    spotlight={0.5}
+                    glow={0.5}
+                    opacity={0.35}
+                    fade={0.7}
+                    trigger="hover"
+                    radius={12}
+                    clickPulse
+                    intro
+                    introDelay={idx * 90}
+                    className="h-full"
                   >
-                    <div className="flex items-center gap-2 text-xs font-medium text-[var(--subtle)]">
-                      <Icon
-                        size={16}
-                        strokeWidth={1.5}
-                        className="shrink-0 text-[var(--accent)]"
-                        aria-hidden="true"
-                      />
-                      {fact.label}
+                    <div className="h-full p-6">
+                      <div className="flex items-center gap-2 text-xs font-medium text-[var(--subtle)]">
+                        <Icon
+                          size={16}
+                          strokeWidth={1.5}
+                          className="shrink-0 text-[var(--accent)]"
+                          aria-hidden="true"
+                        />
+                        {fact.label}
+                      </div>
+                      <p className="mt-3 text-sm font-medium text-[var(--fg)] sm:text-base">
+                        {fact.value}
+                      </p>
                     </div>
-                    <p className="mt-3 text-sm font-medium text-[var(--fg)] sm:text-base">
-                      {fact.value}
-                    </p>
-                  </div>
+                  </PixelCard>
                 )
               })}
             </div>

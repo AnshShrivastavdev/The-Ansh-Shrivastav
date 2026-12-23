@@ -135,10 +135,10 @@ export function PortfolioShell() {
       />
 
       <div ref={contentStartRef} className="relative z-10 bg-[var(--bg)]">
-        <AboutSection />
+        <AboutSection theme={theme} />
         <SkillsSection theme={theme} />
         <ProjectsSection onSelectProject={setSelectedProject} />
-        <ExperienceSection />
+        <ExperienceSection theme={theme} />
         <EducationSection />
         <CertificationsSection />
         <ContactSection theme={theme} />

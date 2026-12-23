@@ -2,8 +2,13 @@ import { EXPERIENCE_ITEMS } from "@/data"
 import { ExperienceItemCard } from "@/features/experience/experience-item-card"
 import { SectionHeader } from "@/components/shared/section-header"
 import { Reveal } from "@/components/shared/reveal"
+import type { ThemeMode } from "@/types"
 
-export function ExperienceSection() {
+interface ExperienceSectionProps {
+  theme?: ThemeMode
+}
+
+export function ExperienceSection({ theme = "dark" }: ExperienceSectionProps) {
   return (
     <section
       id="experience"
@@ -26,7 +31,7 @@ export function ExperienceSection() {
           <div className="space-y-6">
             {EXPERIENCE_ITEMS.map((item, idx) => (
               <Reveal key={item.organization} delayMs={idx * 60}>
-                <ExperienceItemCard item={item} />
+                <ExperienceItemCard item={item} theme={theme} index={idx} />
               </Reveal>
             ))}
           </div>
