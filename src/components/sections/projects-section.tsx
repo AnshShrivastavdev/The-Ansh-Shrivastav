@@ -2,35 +2,60 @@
 
 import * as React from "react"
 import { FEATURED_PROJECTS, PROJECT_FILTER_OPTIONS } from "@/data"
-import {
-  ProjectCard,
-  SecondaryProjectRow,
-} from "@/features/projects/project-card"
 import { SectionHeader } from "@/components/shared/section-header"
-import { Reveal } from "@/components/shared/reveal"
+import {
+  FlowingMenu,
+  type FlowingMenuItem,
+} from "@/components/ui/flowing-menu"
 import { cn } from "@/lib/utils"
-import type { PortfolioProject, ProjectCategoryTag } from "@/types"
+import type { PortfolioProject, ProjectCategoryTag, ThemeMode } from "@/types"
 
 interface ProjectsSectionProps {
+  theme?: ThemeMode
   onSelectProject: (project: PortfolioProject) => void
 }
 
-export function ProjectsSection({ onSelectProject }: ProjectsSectionProps) {
+export function ProjectsSection({
+  theme = "dark",
+  onSelectProject,
+}: ProjectsSectionProps) {
   const [activeFilter, setActiveFilter] = React.useState<
     "All" | ProjectCategoryTag
   >("All")
 
-  const filtered =
-    activeFilter === "All"
-      ? FEATURED_PROJECTS
-      : FEATURED_PROJECTS.filter((project) =>
-          project.filterTags.includes(activeFilter),
-        )
+  const filtered = React.useMemo(
+    () =>
+      activeFilter === "All"
+        ? FEATURED_PROJECTS
+        : FEATURED_PROJECTS.filter((project) =>
+            project.filterTags.includes(activeFilter),
+          ),
+    [activeFilter],
+  )
 
-  const primaryProjects =
-    activeFilter === "All" ? filtered.filter((p) => !p.secondary) : filtered
-  const secondaryProjects =
-    activeFilter === "All" ? filtered.filter((p) => p.secondary) : []
+  const menuItems = React.useMemo<FlowingMenuItem[]>(
+    () =>
+      filtered.map((project) => ({
+        text: project.title,
+        image: project.imageSrc,
+        marquee: project.statusBadge
+          ? `${project.title} · ${project.statusBadge}`
+          : project.title,
+        meta: project.statusBadge ?? project.filterTags.join(" · "),
+      })),
+    [filtered],
+  )
+
+  const handleItemClick = React.useCallback(
+    (_item: FlowingMenuItem, index: number) => {
+      const match = filtered[index]
+      if (match) onSelectProject(match)
+    },
+    [filtered, onSelectProject],
+  )
+
+  const isDark = theme === "dark"
+  const menuHeight = Math.max(240, filtered.length * 108)
 
   return (
     <section
@@ -71,43 +96,38 @@ export function ProjectsSection({ onSelectProject }: ProjectsSectionProps) {
           }
         />
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:gap-8">
-          {primaryProjects.map((project, idx) => {
-            const isFeatured = activeFilter === "All" && idx === 0
-            return (
-              <Reveal
-                key={project.id}
-                delayMs={(idx % 2) * 60}
-                className={isFeatured ? "md:col-span-2" : undefined}
-              >
-                <ProjectCard
-                  project={project}
-                  featured={isFeatured}
-                  onSelect={onSelectProject}
-                />
-              </Reveal>
-            )
-          })}
+        <div
+          className="relative mt-10 w-full"
+          style={{ height: `${menuHeight}px` }}
+        >
+          <FlowingMenu
+            key={activeFilter}
+            items={menuItems}
+            speed={60}
+            direction="alternate"
+            stretch={0.6}
+            magnet={0.25}
+            followCursor={0.4}
+            align="left"
+            showIndex
+            showArrow
+            dimInactive
+            imageShape="rounded"
+            intro={activeFilter === "All"}
+            textColor={isDark ? "#f7f3ee" : "#14151a"}
+            bgColor={isDark ? "#000000" : "#f7f3ee"}
+            marqueeBgColor="#cf1109"
+            marqueeTextColor="#f7f3ee"
+            borderColor={
+              isDark ? "rgba(247, 243, 238, 0.12)" : "rgba(20, 21, 26, 0.14)"
+            }
+            onItemClick={handleItemClick}
+            ariaLabel="Featured projects"
+          />
         </div>
 
-        {secondaryProjects.length > 0 && (
-          <div className="mt-10 space-y-4">
-            <p className="text-xs font-medium text-[var(--subtle)]">
-              Additional hardware and electronics work
-            </p>
-            {secondaryProjects.map((project) => (
-              <Reveal key={project.id} delayMs={60}>
-                <SecondaryProjectRow
-                  project={project}
-                  onSelect={onSelectProject}
-                />
-              </Reveal>
-            ))}
-          </div>
-        )}
-
-        <p className="mt-8 text-xs text-[var(--subtle)]">
-          Blueprint placeholders mark projects awaiting screenshots
+        <p className="mt-6 text-xs text-[var(--subtle)]">
+          Hover a row to preview · click any project for screenshots, stack, and links
         </p>
       </div>
     </section>
