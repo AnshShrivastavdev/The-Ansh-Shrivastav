@@ -94,7 +94,7 @@ export function CertificationsSection({
                 mode="flap"
                 variant="matte"
                 color="#bc1414"
-                paperColor="#f7f3ee"
+                paperColor="#ffffff"
                 tabPosition="right"
                 layout="spread"
                 size={folderSize}

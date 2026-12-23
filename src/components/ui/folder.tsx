@@ -266,25 +266,61 @@ const parseColor = (() => {
   let context: CanvasRenderingContext2D | null = null
   const cache = new Map<string, [number, number, number]>()
   return (value: string): [number, number, number] => {
-    const key = String(value)
+    const key = String(value).trim()
     const cached = cache.get(key)
     if (cached) return cached
-    let rgb: [number, number, number] = [188, 20, 20]
+
+    // Parse hex and rgb() synchronously so SSR and client produce identical CSS vars
+    const hex = key.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i)
+    if (hex) {
+      const digits = hex[1]
+      const rgb: [number, number, number] =
+        digits.length === 3
+          ? [
+              parseInt(digits[0] + digits[0], 16),
+              parseInt(digits[1] + digits[1], 16),
+              parseInt(digits[2] + digits[2], 16),
+            ]
+          : [
+              parseInt(digits.slice(0, 2), 16),
+              parseInt(digits.slice(2, 4), 16),
+              parseInt(digits.slice(4, 6), 16),
+            ]
+      cache.set(key, rgb)
+      return rgb
+    }
+
+    const rgbMatch = key.match(
+      /^rgba?\(\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)(?:\s*,\s*[\d.]+)?\s*\)$/i,
+    )
+    if (rgbMatch) {
+      const rgb: [number, number, number] = [
+        clamp(Math.round(Number(rgbMatch[1])), 0, 255),
+        clamp(Math.round(Number(rgbMatch[2])), 0, 255),
+        clamp(Math.round(Number(rgbMatch[3])), 0, 255),
+      ]
+      cache.set(key, rgb)
+      return rgb
+    }
+
     if (typeof document !== "undefined") {
       context ??= document
         .createElement("canvas")
         .getContext("2d", { willReadFrequently: true })
       if (context) {
         context.clearRect(0, 0, 1, 1)
-        context.fillStyle = "#bc1414"
+        context.fillStyle = "#ffffff"
         context.fillStyle = key
         context.fillRect(0, 0, 1, 1)
         const d = context.getImageData(0, 0, 1, 1).data
-        rgb = [d[0], d[1], d[2]]
+        const rgb: [number, number, number] = [d[0], d[1], d[2]]
+        cache.set(key, rgb)
+        return rgb
       }
     }
-    cache.set(key, rgb)
-    return rgb
+
+    // Never cache an SSR fallback so client renders resolve non-hex colors properly
+    return [255, 255, 255]
   }
 })()
 
@@ -1188,7 +1224,7 @@ export function Folder({
   mode = "flap",
   variant = "solid",
   color = "#bc1414",
-  paperColor = "#f7f3ee",
+  paperColor = "#ffffff",
   tabPosition = "right",
   layout = "spread",
   size = 1,
