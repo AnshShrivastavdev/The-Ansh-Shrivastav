@@ -143,7 +143,7 @@ export function PortfolioShell() {
         />
         <ExperienceSection theme={theme} />
         <EducationSection />
-        <CertificationsSection />
+        <CertificationsSection theme={theme} />
         <ContactSection theme={theme} />
         <SiteFooter theme={theme} />
       </div>
