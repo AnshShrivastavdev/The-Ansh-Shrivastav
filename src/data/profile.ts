@@ -63,6 +63,9 @@ export const CONTACT_INFO = {
   linkedinLabel: "linkedin.com/in/ansh-shrivastav-418060378",
   githubUrl: "https://github.com/AnshShrivastavdev",
   githubHandle: "github.com/AnshShrivastavdev",
+  instagramUrl:
+    "https://www.instagram.com/ansh.shrivastav.07?cnvx=MTVjYzY1Z2RhaHpybA==",
+  instagramHandle: "@ansh.shrivastav.07",
   /** Optional form backend endpoint (e.g. Formspree / Web3Forms). When empty, form opens a mailto draft. */
   formEndpoint: "",
 } as const
