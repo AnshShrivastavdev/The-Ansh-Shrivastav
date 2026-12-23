@@ -7,6 +7,9 @@ import { cn } from "@/lib/utils"
 
 type FormStatus = "idle" | "submitting" | "sent" | "error"
 
+const FORM_ENDPOINT =
+  process.env.NEXT_PUBLIC_CONTACT_ENDPOINT?.trim() || CONTACT_INFO.formEndpoint
+
 export function ContactForm() {
   const [name, setName] = React.useState("")
   const [email, setEmail] = React.useState("")
@@ -45,11 +48,11 @@ export function ContactForm() {
       return
     }
 
-    if (CONTACT_INFO.formEndpoint) {
+    if (FORM_ENDPOINT) {
       setStatus("submitting")
       setFeedback("")
       try {
-        const res = await fetch(CONTACT_INFO.formEndpoint, {
+        const res = await fetch(FORM_ENDPOINT, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -90,7 +93,7 @@ export function ContactForm() {
       <div className="mb-6 flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border)] pb-4">
         <h3 className="text-sm font-medium text-[var(--fg)]">Send a message</h3>
         <span className="font-mono-label text-xs text-[var(--subtle)]">
-          {CONTACT_INFO.formEndpoint ? "Direct delivery" : "Opens email draft"}
+          {FORM_ENDPOINT ? "Direct delivery" : "Opens email draft"}
         </span>
       </div>
 
@@ -193,7 +196,7 @@ export function ContactForm() {
           <Send size={16} strokeWidth={1.5} aria-hidden="true" />
           {status === "submitting"
             ? "Sending"
-            : CONTACT_INFO.formEndpoint
+            : FORM_ENDPOINT
               ? "Send message"
               : "Open email draft"}
         </button>

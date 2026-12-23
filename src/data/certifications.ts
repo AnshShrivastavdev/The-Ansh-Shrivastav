@@ -25,17 +25,23 @@ export const CERTIFICATION_ITEMS: CertificationItem[] = [
   {
     index: "03",
     issuer: "Cisco Networking Academy",
-    title: "Cisco Networking Academy",
-    badge: "Title Pending",
-    details: ["Networking-related learning and certification."],
+    title: "Network Technician Career Path",
+    badge: "CCST Networking Prep",
+    details: [
+      "Cisco Networking Academy.",
+      "Prepares for the entry-level Cisco Certified Support Technician (CCST) Networking certification.",
+    ],
     credentialUrl: "",
   },
   {
     index: "04",
-    issuer: "Google Cloud",
-    title: "Google Cloud",
-    badge: "Title Pending",
-    details: ["MLOps-related learning/certification."],
+    issuer: "Google Cloud Skills Boost",
+    title: "MLOps for GenAI",
+    badge: "MLOps · GenAI",
+    details: [
+      "Google Cloud Skills Boost.",
+      "MLOps concepts and workflows for generative AI.",
+    ],
     credentialUrl: "",
   },
 ]

@@ -19,7 +19,7 @@ export function SkillsSection({ theme = "dark" }: SkillsSectionProps) {
   return (
     <section
       id="skills"
-      className="relative border-t border-[var(--border)] bg-[var(--bg-alt)] py-24 sm:py-28"
+      className="relative border-t border-[var(--border)] bg-[var(--bg-alt)] py-16 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <SectionHeader
@@ -28,7 +28,7 @@ export function SkillsSection({ theme = "dark" }: SkillsSectionProps) {
           description="Frontend, backend, and software development lead the stack — complemented by AI/ML integration and an Electrical & VLSI engineering background."
         />
 
-        <div className="border-b border-[var(--border)] py-8 text-[var(--fg)]">
+        <div className="border-b border-[var(--border)] py-6 text-[var(--fg)] sm:py-8">
           <LogoLoop
             logos={TECH_LOGOS}
             speed={80}
@@ -47,7 +47,7 @@ export function SkillsSection({ theme = "dark" }: SkillsSectionProps) {
           />
         </div>
 
-        <div className="mt-10">
+        <div className="mt-8 sm:mt-10">
           <MagicBento
             items={items}
             columns={4}

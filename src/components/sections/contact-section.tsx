@@ -46,7 +46,7 @@ export function ContactSection({ theme = "dark" }: ContactSectionProps) {
   return (
     <section
       id="contact"
-      className="relative border-t border-[var(--border)] bg-[var(--bg)] py-24 sm:py-28"
+      className="relative border-t border-[var(--border)] bg-[var(--bg)] py-16 sm:py-24 lg:py-28"
     >
       <div
         className="pointer-events-none absolute inset-0 overflow-hidden"
@@ -69,7 +69,7 @@ export function ContactSection({ theme = "dark" }: ContactSectionProps) {
           headingClassName="leading-[0.94] lg:text-7xl"
         />
 
-        <div className="mt-12 grid gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="mt-8 grid gap-8 sm:mt-12 lg:grid-cols-12 lg:gap-16">
           <Reveal
             className="flex flex-col justify-between lg:col-span-5"
             delayMs={60}

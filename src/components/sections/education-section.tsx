@@ -7,7 +7,7 @@ export function EducationSection() {
   return (
     <section
       id="education"
-      className="relative border-t border-[var(--border)] bg-[var(--bg)] py-20 sm:py-24"
+      className="relative border-t border-[var(--border)] bg-[var(--bg)] py-16 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <SectionHeader
@@ -19,7 +19,7 @@ export function EducationSection() {
         <div className="divide-y divide-[var(--border)] border-b border-[var(--border)]">
           {EDUCATION_ITEMS.map((item) => (
             <Reveal key={item.institution} delayMs={60}>
-              <article className="grid gap-6 py-8 md:grid-cols-12 md:items-center md:gap-8">
+              <article className="grid gap-4 py-6 sm:gap-6 sm:py-8 md:grid-cols-12 md:items-center md:gap-8">
                 <div className="md:col-span-3">
                   <p className="font-mono-label text-sm font-medium text-[var(--accent)]">
                     {item.duration}

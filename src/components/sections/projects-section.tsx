@@ -60,7 +60,7 @@ export function ProjectsSection({
   return (
     <section
       id="projects"
-      className="relative border-t border-[var(--border)] bg-[var(--bg)] py-24 sm:py-28"
+      className="relative border-t border-[var(--border)] bg-[var(--bg)] py-16 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <SectionHeader
@@ -97,7 +97,7 @@ export function ProjectsSection({
         />
 
         <div
-          className="relative mt-10 w-full"
+          className="relative mt-6 w-full sm:mt-10"
           style={{ height: `${menuHeight}px` }}
         >
           <FlowingMenu

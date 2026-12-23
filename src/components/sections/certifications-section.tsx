@@ -76,7 +76,7 @@ export function CertificationsSection({
   return (
     <section
       id="certifications"
-      className="relative overflow-x-clip border-t border-[var(--border)] bg-[var(--bg-alt)] py-24 sm:py-28"
+      className="relative overflow-x-clip border-t border-[var(--border)] bg-[var(--bg-alt)] py-16 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <SectionHeader
@@ -85,9 +85,9 @@ export function CertificationsSection({
           description="Selected coursework, industry simulations, and cloud learning credentials"
         />
 
-        <div className="mt-12 grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-10">
+        <div className="mt-8 grid gap-8 sm:mt-12 lg:grid-cols-12 lg:items-center lg:gap-10">
           <Reveal className="lg:col-span-6" delayMs={60}>
-            <div className="flex flex-col items-center justify-center rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-4 pt-36 pb-16 sm:pt-44 sm:pb-20">
+            <div className="flex flex-col items-center justify-center rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-4 pt-28 pb-12 sm:pt-44 sm:pb-20">
               <Folder
                 label="certifications"
                 items={folderItems}
@@ -168,8 +168,8 @@ export function CertificationsSection({
                       ))}
                     </ul>
 
-                    <div className="mt-4 border-t border-[var(--border)] pt-3">
-                      {cert.credentialUrl ? (
+                    {cert.credentialUrl ? (
+                      <div className="mt-4 border-t border-[var(--border)] pt-3">
                         <a
                           href={cert.credentialUrl}
                           target="_blank"
@@ -184,12 +184,8 @@ export function CertificationsSection({
                             aria-hidden="true"
                           />
                         </a>
-                      ) : (
-                        <span className="font-mono-label text-xs text-[var(--subtle)]">
-                          Credential link pending
-                        </span>
-                      )}
-                    </div>
+                      </div>
+                    ) : null}
                   </div>
                 )
               })}

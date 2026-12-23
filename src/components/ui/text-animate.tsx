@@ -234,6 +234,8 @@ function TextAnimateBase({
       }
     : preset.item
 
+  const splitAccessible = accessible && by !== "text"
+
   return (
     <AnimatePresence mode="popLayout">
       <MotionComponent
@@ -244,15 +246,14 @@ function TextAnimateBase({
         exit="exit"
         className={`whitespace-pre-wrap ${className}`.trim()}
         viewport={{ once, amount: 0.2 }}
-        aria-label={accessible ? children : undefined}
         {...props}
       >
-        {accessible && <span className="sr-only">{children}</span>}
+        {splitAccessible && <span className="sr-only">{children}</span>}
         {segments.map((segment, i) => (
           <motion.span
             key={`${by}-${segment}-${i}`}
             variants={finalItemVariants}
-            aria-hidden={accessible ? true : undefined}
+            aria-hidden={splitAccessible ? true : undefined}
             className={`${
               by === "text"
                 ? "block whitespace-normal"

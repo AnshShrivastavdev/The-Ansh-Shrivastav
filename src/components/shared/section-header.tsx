@@ -29,7 +29,7 @@ export function SectionHeader({
     <Reveal>
       <div
         className={cn(
-          "flex flex-col gap-4 border-b border-[var(--border)] pb-8",
+          "flex flex-col gap-3 border-b border-[var(--border)] pb-5 sm:gap-4 sm:pb-8",
           aside
             ? "gap-6 lg:flex-row lg:items-end lg:justify-between"
             : description

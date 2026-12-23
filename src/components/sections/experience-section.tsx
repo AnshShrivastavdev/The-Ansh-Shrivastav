@@ -12,7 +12,7 @@ export function ExperienceSection({ theme = "dark" }: ExperienceSectionProps) {
   return (
     <section
       id="experience"
-      className="relative border-t border-[var(--border)] bg-[var(--bg-alt)] py-24 sm:py-28"
+      className="relative border-t border-[var(--border)] bg-[var(--bg-alt)] py-16 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <SectionHeader
@@ -22,7 +22,7 @@ export function ExperienceSection({ theme = "dark" }: ExperienceSectionProps) {
           descriptionClassName="max-w-xs"
         />
 
-        <div className="relative mt-12">
+        <div className="relative mt-8 sm:mt-12">
           <div
             className="absolute top-3 bottom-3 left-3 w-px bg-[var(--border)] md:left-4"
             aria-hidden="true"

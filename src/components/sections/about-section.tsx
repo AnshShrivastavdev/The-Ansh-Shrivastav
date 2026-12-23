@@ -66,7 +66,7 @@ export function AboutSection({ theme = "dark" }: { theme?: ThemeMode }) {
   return (
     <section
       id="about"
-      className="relative border-t border-[var(--border)] bg-[var(--bg)] py-24 sm:py-28"
+      className="relative border-t border-[var(--border)] bg-[var(--bg)] py-16 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-8">
         <SectionHeader
@@ -76,7 +76,7 @@ export function AboutSection({ theme = "dark" }: { theme?: ThemeMode }) {
           headingClassName="lg:text-7xl"
         />
 
-        <div className="mt-12 grid gap-12 lg:grid-cols-12 lg:items-start lg:gap-16">
+        <div className="mt-8 grid gap-8 sm:mt-12 lg:grid-cols-12 lg:items-start lg:gap-16">
           <Reveal className="lg:col-span-4" delayMs={80}>
             <div className="mx-auto w-full max-w-[380px] lg:mx-0">
               <ReflectiveCard
@@ -145,7 +145,7 @@ export function AboutSection({ theme = "dark" }: { theme?: ThemeMode }) {
               ))}
             </div>
 
-            <div className="mt-12 grid gap-4 sm:grid-cols-2">
+            <div className="mt-8 grid gap-4 sm:mt-12 sm:grid-cols-2">
               {SITE_PROFILE.aboutFacts.map((fact, idx) => {
                 const Icon = FACT_ICONS[fact.key]
                 return (
